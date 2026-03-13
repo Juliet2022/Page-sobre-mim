@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juliete Kepp | Desenvolvedora Front End</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+background-image:url("background.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.overlay{
+background:rgba(0,0,0,0.65);
+position:absolute;
+width:100%;
+height:100%;
+top:0;
+left:0;
+}
+
+.container{
+position:relative;
+color:white;
+text-align:center;
+z-index:1;
+max-width:800px;
+padding:40px;
+}
+
+h1{
+font-size:55px;
+letter-spacing:2px;
+}
+
+h2{
+margin-top:10px;
+font-weight:300;
+color:#f0f0f0;
+}
+
+.skills{
+margin-top:25px;
+font-size:18px;
+letter-spacing:1px;
+}
+
+.buttons{
+margin-top:40px;
+}
+
+.btn{
+text-decoration:none;
+padding:14px 28px;
+margin:10px;
+border-radius:30px;
+font-size:16px;
+transition:0.3s;
+display:inline-block;
+}
+
+.linkedin{
+background:#0077b5;
+color:white;
+}
+
+.github{
+background:#333;
+color:white;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+<h1>Juliete Kepp</h1>
+
+<h2>Desenvolvedora de Software</h2>
+
+<p class="skills">
+Foco em Front End <br>
+HTML • CSS • JavaScript • Landing Pages
+</p>
+
+<div class="buttons">
+
+<a class="btn linkedin" 
+href="https://www.linkedin.com/in/juliete-synaria-kepp-batista-a973b4171" 
+target="_blank">
+LinkedIn
+</a>
+
+<a class="btn github" 
+href="https://github.com/Juliet2022" 
+target="_blank">
+GitHub
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+document.querySelectorAll(".btn").forEach(btn=>{
+btn.addEventListener("mouseover",()=>{
+btn.style.opacity="0.8"
+})
+
+btn.addEventListener("mouseout",()=>{
+btn.style.opacity="1"
+})
+})
+
+</script>
+
+</body>
+</html>
